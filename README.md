@@ -146,6 +146,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`anthropic-pdf`](https://github.com/anthropics/skills/tree/main/skills/pdf) - Generate PDF documents with layouts, charts, and structured content.
 - [`anthropic-pptx`](https://github.com/anthropics/skills/tree/main/skills/pptx) - Create PowerPoint presentations with slides, layouts, and visual content.
 - [`anthropic-xlsx`](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Build Excel spreadsheets with formulas, charts, and data formatting.
+- [`readable-markdown`](https://github.com/Chiadok/eazyreader/tree/main/skills/readable-markdown) - Restyle long Markdown for a person to read, keeping every word, then check word preservation with a script.
 
 ### Utilities
 
