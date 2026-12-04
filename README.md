@@ -85,6 +85,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`incident-response`](resources/incident-response/SKILL.md) - Handle production incidents — triage severity, mitigate, communicate status, and write blameless postmortems.
 - [`systematic-debugging`](resources/systematic-debugging/SKILL.md) - Structured debugging methodology — reproduce, isolate, hypothesize, and verify using git bisect, binary search, and logging.
 - [`chatcrystal`](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills) - Local-first memory recall and writeback skills for AI coding sessions via ChatCrystal Core and MCP.
+- [`tivrin-job-search`](https://github.com/Tivrin/tivrin-claude-cursor-skills/tree/main/skills/tivrin-job-search) - Query 600,000+ live direct-employer jobs, benchmark employer-stated salaries, and run ATS resume-to-JD matching via Tivrin's zero-auth MCP server and OpenAPI 3.1 API.
 
 ### Infrastructure & DevOps
 
