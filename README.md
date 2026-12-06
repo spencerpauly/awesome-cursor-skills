@@ -225,6 +225,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [skills.sh](https://skills.sh/) - Leaderboard and directory for popular skill repositories.
 - [AgentDepot.dev](https://agentdepot.dev/) - Open-source explorer for agents, skills, and rules.
 - [CursorDirectory](https://cursor.directory/) - Community directory for Cursor rules and configurations.
+- [Skillland](https://skillland.io/agents/cursor) - Index of popular skills that work in Cursor, each scored by an open SKILL.md validator.
 
 ### Tools
 
