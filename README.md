@@ -127,6 +127,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`vercel-react-view-transitions`](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions) - Implement the View Transitions API in React/Next.js for smooth page and component animations.
 - [`vercel-composition-patterns`](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) - Component composition, code splitting, and server/client boundary patterns for Next.js.
 - [`react-native-patterns`](resources/react-native-patterns/SKILL.md) - Build mobile apps with React Native and Expo — navigation, platform-specific code, performance, and native modules.
+- [`mint-threejs-skills`](https://github.com/mintdotgg/mint-threejs-skills) - Open-source (MIT) Three.js and WebGL/WebGPU agent skills covering scene architecture, PBR lighting, camera rigs, shaders, physics, animation, GLTF/GLB loading, and ~5,470 free CC0 3D models from mint.gg.
 
 ### Planning & Architecture
 
