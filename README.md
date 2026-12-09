@@ -127,6 +127,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`vercel-react-view-transitions`](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-view-transitions) - Implement the View Transitions API in React/Next.js for smooth page and component animations.
 - [`vercel-composition-patterns`](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) - Component composition, code splitting, and server/client boundary patterns for Next.js.
 - [`react-native-patterns`](resources/react-native-patterns/SKILL.md) - Build mobile apps with React Native and Expo — navigation, platform-specific code, performance, and native modules.
+- [`allyward`](https://github.com/NotAisu/allyward/tree/main/skills/allyward) - Offline WCAG 2.2 AA accessibility check-fix-recheck skill with a local stdio MCP server (82 Proven rules across HTML, React, Vue, Svelte, Angular, and Astro) and a Cursor plugin bundle.
 
 ### Planning & Architecture
 
