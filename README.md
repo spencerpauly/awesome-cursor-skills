@@ -156,6 +156,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`seo-analysis`](https://github.com/nowork-studio/toprank/blob/main/seo/seo-analysis/SKILL.md) - Full SEO audit using Search Console, URL inspection, PageSpeed, technical crawling, metadata checks, schema review, and a prioritized 30-day action plan.
 - [`writing-copy`](resources/writing-copy/SKILL.md) - Write marketing copy for landing pages, CTAs, emails, microcopy, and product descriptions.
 - [`concise`](https://github.com/Cpp1022/concise) - Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI.
+- [`mcpmails-physical`](https://github.com/FlicLabs/mcpmails-mcp/tree/main/skills/mcpmails-physical) - Send real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM) via Streamable HTTP MCP (`https://mcpmails.com/mcp`) with Stripe or HTTP x402 Base USDC settlement; repo also includes `mcpmails-hyper-abm` and `mcpmails-bespoke-negotiator` (`npx skills add FlicLabs/mcpmails-mcp`).
 
 ## Plugins
 
