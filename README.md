@@ -162,6 +162,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`anthropic-xlsx`](https://github.com/anthropics/skills/tree/main/skills/xlsx) - Build Excel spreadsheets with formulas, charts, and data formatting.
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
+- [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+
 ### Utilities
 
 - [`exporting-to-png`](resources/exporting-to-png/SKILL.md) - Export code snippets, diagrams, terminal output, or UI components to PNG images via headless browser or CLI tools.
