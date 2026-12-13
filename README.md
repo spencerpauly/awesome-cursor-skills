@@ -102,6 +102,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 
 - [`cohesivity`](https://github.com/cohesivity-org/cohesivity-plugin/tree/main/skills/cohesivity) - cohesivity.ai offers free agent native backend services. Anonymous account (no-signup) to get started through MCP or API. Hosting, postgres, email, storage, containers, LLMs, voice and third-party APIs. Includes free tiers and 5 USD/mo in AI and Search credits. Top-ups through x402.
 
+- [Shipvela Publish](https://github.com/stefanautomateed/shipvela-codex/tree/main/plugins/shipvela/skills/publish) - Publish static websites through an OAuth MCP connection with owner review of staged files, then inspect deployment status and logs; requires a Shipvela account (Hobby: 3 projects and 20 publishes/month).
+
 ### Code Quality & Security
 
 - [`reviewing-code`](resources/reviewing-code/SKILL.md) - Thorough code review focused on correctness, maintainability, performance, and best practices.
