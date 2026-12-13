@@ -81,6 +81,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`aftertaste`](https://github.com/mcbbugu/aftertaste) - Screenshot a preview URL and score whether the UI still looks like AI slop. Can write a Cursor skill from the fonts and colors it found.
 - [`api-smoke-testing`](resources/api-smoke-testing/SKILL.md) - Discover API routes from the codebase, hit every endpoint, and report which ones return errors.
 - [agent-qa](https://github.com/vostride/agent-qa/tree/main/skills) - Three Cursor-compatible Agent Skills for authoring, running, and triaging natural-language web/mobile tests with persistent execution memory.
+- [`box`](https://github.com/Xeno-CI/box-cli/tree/main/skills/box) - Build, test and screenshot an iOS app on a remote Mac from Windows or Linux with the box CLI, and read compile errors as file:line and one line per test (XenoBox account, prepaid).
 
 ### Workflow
 
