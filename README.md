@@ -178,6 +178,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`writing-copy`](resources/writing-copy/SKILL.md) - Write marketing copy for landing pages, CTAs, emails, microcopy, and product descriptions.
 - [`concise`](https://github.com/Cpp1022/concise) - Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI.
 - [`orkas-video-router`](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) - Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit.
+- [`mylastwill`](https://github.com/FlicLabs/mylastwill-mcp/tree/main/skills/mylastwill) - Free 501(c)(3) nonprofit Agent Skill and zero-auth Streamable HTTP MCP server (`https://mylastwill.org/mcp`, 15 tools) for U.S. will & codicil drafting, 50-state signing/probate/intestacy rules, IRS charity EIN lookup, shadow-estate conflict audits, and pre-tax IRA charitable tax-alpha calculations.
 
 ## Plugins
 
