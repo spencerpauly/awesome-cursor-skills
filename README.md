@@ -178,6 +178,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`writing-copy`](resources/writing-copy/SKILL.md) - Write marketing copy for landing pages, CTAs, emails, microcopy, and product descriptions.
 - [`concise`](https://github.com/Cpp1022/concise) - Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI.
 - [`orkas-video-router`](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) - Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit.
+- [`gripui`](https://github.com/DO-SAY-GO/grip-plugin/tree/main/plugins/grip/skills/gripui) - Automate local Chrome (CDP) and Firefox (WebDriver BiDi) from Cursor using `SKILL.md` guidance, structured page state (`gripui hud`), numbered action refs (`gripui do <n>`), the `com.gripui/grip` stdio MCP server, and mid-run `human-drives`/`agent-drives` handoff for logins, 2FA, and CAPTCHAs. Free skill wrapper; requires the `gripui` binary and a paid DOSAYGO Grip license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier; [pricing](https://gripui.com/go/gh-cursor-skills?to=pricing)).
 
 ## Plugins
 
