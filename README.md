@@ -179,6 +179,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`concise`](https://github.com/Cpp1022/concise) - Chinese-first concise mode skill. Compresses Cursor agent replies on two layers (expression + content) with auto-relax for safety, multi-step, and parameter-heavy cases. Works across Cursor, Claude Code, and Codex CLI.
 - [`orkas-video-router`](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) - Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit.
 - [`last30days`](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) - Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranked by real engagement, and get one cited brief. Install with `npx skills add mvanhorn/last30days-skill -g -a cursor`.
+- [`heyalgo`](https://github.com/algominds-ai/heyalgo-plugin) - Hosted B2B sales and outbound GTM MCP server (`https://app.heyalgo.ai/api/mcp`, OAuth 2.1) with 5 Cursor skills for buyer signal research, contact enrichment, approval-gated multi-channel campaigns, and Master Inbox triage.
 
 ## Plugins
 
