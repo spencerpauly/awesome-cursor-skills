@@ -224,6 +224,7 @@ Official Cursor marketplace plugins with bundled skills. Install via **Cursor Se
 - [Plain](https://cursor.com/cn/marketplace/plain) - Support threads, customer management, and help center articles.
 - [Turbopuffer](https://cursor.com/cn/marketplace/turbopuffer) - Vector and full-text search database integration.
 - [Superpower Builder](https://github.com/redhuntlabs/superpower-builder) - Interview-driven meta-builder that turns recurring tasks into reusable `SKILL.md` files, routed by kind (workflow, discipline, content, subagent) with baseline-vs-with-skill pressure-testing on each generated skill. Ships 25 bundled superpowers covering dev (TDD, plan/execute) and non-dev (research, writing, decisions) work. Installs via Cursor plugin descriptor (`.cursor-plugin/plugin.json`).
+- [Rush](https://github.com/phnx-labs/rush-mcp) - (`fix-a-bug`, `review-a-pr` + 4 more) Hand a task to an agent on Rush's hosted cloud through a remote MCP server and get back a pull request, a review, a report or files. Needs a Rush account. Installs via Cursor plugin descriptor (`.cursor-plugin/plugin.json`).
 
 ## Cursor Resources
 
