@@ -259,6 +259,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [PostHog/context-mill](https://github.com/PostHog/context-mill) - Assemble context for AI agents into Agent Skills-compliant packages.
 - [Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Official skill for drafting, testing, and optimizing custom SKILL.md files.
 - [Skills Config Manager](https://github.com/zhyyhz7785/skills-config-manager) - Local-first library and ledger for Cursor skills and rules; the library is not in effect until you deploy.
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - Local Rust MCP server and Chrome extension for driving your real signed-in Chrome and desktop apps in the background.
 
 ---
 
