@@ -63,6 +63,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 ### Error Tracking & Monitoring
 
 - [`adding-error-tracking`](resources/adding-error-tracking/SKILL.md) - Add Sentry crash reporting, performance monitoring, and source maps.
+- [`traceroot-skills`](https://github.com/traceroot-ai/traceroot-skills/tree/main/skills) - Four skills that add traceroot tracing to an LLM app, send a first trace, read traces and evaluation runs from the terminal, and write offline evals.
 
 ### Authentication & Payments
 
