@@ -251,6 +251,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [AgentDepot.dev](https://agentdepot.dev/) - Open-source explorer for agents, skills, and rules.
 - [CursorDirectory](https://cursor.directory/) - Community directory for Cursor rules and configurations.
 - [awesome-agentic-ai](https://github.com/adriannoes/awesome-agentic-ai) - Learning hub of Cursor, Claude Code, and Codex skills, prompts, notebooks, and papers.
+- [awesome-ai-design-skills](https://github.com/LinklyAI/awesome-ai-design-skills) - Curated design skills for Claude Code, Codex and Cursor in 11 categories, each with a live demo.
 
 ### Tools
 
