@@ -180,6 +180,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`orkas-video-router`](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) - Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit.
 - [`last30days`](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) - Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranked by real engagement, and get one cited brief. Install with `npx skills add mvanhorn/last30days-skill -g -a cursor`.
 - [`hyperframes`](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) - Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with `npx skills add heygen-com/hyperframes -a cursor`.
+- [`packopt`](https://github.com/bittee/packopt-mcp/tree/main/skills/packopt) - Solve 3D bin-packing and cartonization, compare US/EU carrier DIM-weight rates (UPS, FedEx, USPS, DHL, DPD, GLS), plan GMA/EPAL pallet Ti-Hi layers, and audit EU PPWR Article 24 (`<=50%` empty-space ratio) compliance via the free-tier Streamable HTTP MCP server (`https://packopt.xyz/mcp`, 8 read-only tools, no API key required).
 
 ## Plugins
 
