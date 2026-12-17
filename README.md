@@ -165,6 +165,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
 - [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+- [`tday-capture`](https://github.com/tday-com/tday-plugins/tree/main/skills/tday-capture) - Record narrated demo videos of the app you are building with tday.com, from a web app, Electron app, terminal, iOS Simulator or Android emulator.
 
 ### Utilities
 
