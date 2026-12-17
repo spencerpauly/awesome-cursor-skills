@@ -226,6 +226,7 @@ Official Cursor marketplace plugins with bundled skills. Install via **Cursor Se
 - [Turbopuffer](https://cursor.com/cn/marketplace/turbopuffer) - Vector and full-text search database integration.
 - [Superpower Builder](https://github.com/redhuntlabs/superpower-builder) - Interview-driven meta-builder that turns recurring tasks into reusable `SKILL.md` files, routed by kind (workflow, discipline, content, subagent) with baseline-vs-with-skill pressure-testing on each generated skill. Ships 25 bundled superpowers covering dev (TDD, plan/execute) and non-dev (research, writing, decisions) work. Installs via Cursor plugin descriptor (`.cursor-plugin/plugin.json`).
 - [ClickHouse Loom](https://cursor.com/marketplace/clickhouse-loom) - (`loom`, `loom-code` + 2 more) Shared memory linked to code, a code index and document search from a self-hosted server via MCP.
+- [Sprites](https://github.com/sprites-ai/cursor-plugin) - (`sprites-marketing`) Ad accounts, SEO and content via a hosted MCP, with every change approved first.
 
 ## Cursor Resources
 
