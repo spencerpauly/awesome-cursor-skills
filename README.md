@@ -105,6 +105,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 
 - [Shipvela Publish](https://github.com/stefanautomateed/shipvela-codex/tree/main/plugins/shipvela/skills/publish) - Publish static websites through an OAuth MCP connection with owner review of staged files, then inspect deployment status and logs; requires a Shipvela account (Hobby: 3 projects and 20 publishes/month).
 
+- [`geminilaunch-publish`](https://github.com/FlicLabs/agent-skills/tree/main/skills/geminilaunch-publish) - Publish HTML, React (JSX), and static ZIP websites to live HTTPS URLs from Cursor via GeminiLaunch's OAuth 2.1 MCP server (`https://www.geminilaunch.com/api/mcp`); requires a GeminiLaunch account (free tier: 3 live sites, 20 publishes/day, free SSL).
+
 ### Code Quality & Security
 
 - [Insomnia Security Plugin & Skill](https://github.com/CQR-Cybersecurity-LLC/insomnia-mcp) - Claude Code / Cursor / Antigravity security plugin & MCP server delivering 160 SAST/taint, live secret validation, SCA/SBOM, Web DAST, OSINT, and 21,100+ 1-Day CVE verification tools (`https://mcp.insom.ai/mcp`, 50 free credits).
