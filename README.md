@@ -180,6 +180,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`orkas-video-router`](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) - Route video briefs to composition, editing, generation, or end-to-end assembly with the MIT-licensed OrkasVideoStudio toolkit.
 - [`last30days`](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md) - Research any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web from the last 30 days, ranked by real engagement, and get one cited brief. Install with `npx skills add mvanhorn/last30days-skill -g -a cursor`.
 - [`hyperframes`](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) - Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with `npx skills add heygen-com/hyperframes -a cursor`.
+- [`scrapingrabbit`](https://github.com/scrapingrabbit/scrapingrabbit-skills/blob/main/skills/scrapingrabbit/SKILL.md) - Pull public web data through the ScrapingRabbit API: YouTube transcripts and comments, TikTok, Instagram and X profiles, Amazon and Walmart products, Google Maps, News, Trends and Scholar, plus domain and SEO checks; it can create the API key in chat.
 
 ## Plugins
 
