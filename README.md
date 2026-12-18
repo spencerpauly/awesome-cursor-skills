@@ -71,6 +71,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`authsome`](https://github.com/agentrhq/authsome) - Local credential broker for AI agents. Log in once via OAuth2 or API key, encrypted vault stores credentials, local proxy injects them at request time so Cursor's agent never sees raw secrets. 45 providers bundled including GitHub, Google, OpenAI, Linear, Slack, Notion, Resend, Stripe.
 - [`eu-einvoicing-en16931-compliance`](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance) - Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0), run live INSEE/VIES/OpenPeppol audits, and generate/parse ISO 20022 SEPA pain.001, pain.008 & camt.053/054 XML via Remote MCP.
 
+- [`radar-agent-tools`](https://github.com/Radarbg/radar-agent-tools-plugin/tree/main/skills/radar-agent-tools) - Validate EU VAT/VIES, IBAN/SEPA, XRechnung/ZUGFeRD e-invoices, HS codes, KYB/sanctions/LEI, SEC EDGAR, FX, crypto/DeFi, FDA and CVE data via Radar's hosted Streamable-HTTP MCP server (1,100+ deterministic tools, free 100-call trial key or x402 USDC pay-per-call).
 ### Testing
 
 - [`adding-e2e-tests`](resources/adding-e2e-tests/SKILL.md) - Set up Playwright with config, example tests, page objects, and CI integration.
