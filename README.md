@@ -142,6 +142,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`vercel-composition-patterns`](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) - Component composition, code splitting, and server/client boundary patterns for Next.js.
 - [`react-native-patterns`](resources/react-native-patterns/SKILL.md) - Build mobile apps with React Native and Expo — navigation, platform-specific code, performance, and native modules.
 - [`honest-dataviz`](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence/tree/main/honest-dataviz) - Decide whether it should be a chart at all, then fix form, colour and type so the result reads at a glance, survives a colour-blind reviewer, and implies no more certainty than the data has.
+- [`bklit-ui`](https://github.com/bklit/bklit-ui/tree/main/skills) - Four skills for Bklit UI, open-source animated chart components for React and React Native installed from the `@bklit` shadcn registry: install, compose and theme charts, style them from plain-language descriptions, migrate from Recharts, shadcn/ui charts or TanStack Charts, and name chart parts. Install with `npx skills add bklit/bklit-ui`.
 
 ### Planning & Architecture
 
