@@ -266,6 +266,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [Skills Config Manager](https://github.com/zhyyhz7785/skills-config-manager) - Local-first library and ledger for Cursor skills and rules; the library is not in effect until you deploy.
 
 ---
+- [`ignav-skill`](https://github.com/gusgordon/ignav-skill) - Agent skills and hosted MCP setup for [Ignav](https://ignav.com/flight-mcp-server): search live one-way, round-trip, and multi-city flights, compare 31-day cheapest-date calendars, retrieve direct airline/booking-site links, and migrate codebases off the retired Amadeus Self-Service API. Install with `npx skills add gusgordon/ignav-skill`.
 
 ## Contributing
 
