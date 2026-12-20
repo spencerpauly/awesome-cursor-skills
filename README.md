@@ -144,6 +144,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`honest-dataviz`](https://github.com/dylnbaker15/Claude-Skills-For-Business-Intelligence/tree/main/honest-dataviz) - Decide whether it should be a chart at all, then fix form, colour and type so the result reads at a glance, survives a colour-blind reviewer, and implies no more certainty than the data has.
 - [`bklit-ui`](https://github.com/bklit/bklit-ui/tree/main/skills) - Four skills for Bklit UI, open-source animated chart components for React and React Native installed from the `@bklit` shadcn registry: install, compose and theme charts, style them from plain-language descriptions, migrate from Recharts, shadcn/ui charts or TanStack Charts, and name chart parts. Install with `npx skills add bklit/bklit-ui`.
 - [`stringers`](https://github.com/komako-workshop/stringers) - Open-source mobile UI & indie app builder skill with 300+ curated UI design systems (`DESIGN.md`), 100 on-device 60fps SwiftUI and Expo animations with source code, 166 real iPhone onboarding/paywall flows, and a 26-rule offline App Store rejection preflight scanner. Install with `npx skills add komako-workshop/stringers`.
+- [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) - Restrained dual-register web UI design skill (Apache-2.0) enforcing one signature visual per page, tight element budgets, responsive contrast, and zero-jank motion. Install with `npx skills add suzhe-ai/suzhe-ui`.
 
 ### Planning & Architecture
 
