@@ -70,6 +70,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`adding-stripe`](resources/adding-stripe/SKILL.md) - Integrate Stripe checkout, subscriptions, webhooks, and customer portal.
 - [`authsome`](https://github.com/agentrhq/authsome) - Local credential broker for AI agents. Log in once via OAuth2 or API key, encrypted vault stores credentials, local proxy injects them at request time so Cursor's agent never sees raw secrets. 45 providers bundled including GitHub, Google, OpenAI, Linear, Slack, Notion, Resend, Stripe.
 - [`eu-einvoicing-en16931-compliance`](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance) - Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0), run live INSEE/VIES/OpenPeppol audits, and generate/parse ISO 20022 SEPA pain.001, pain.008 & camt.053/054 XML via Remote MCP.
+- [`eu-einvoice-skill`](https://github.com/francis-lhj1994/eu-einvoice-skill) - Zero-egress local and keyless remote MCP skill (`SKILL.md`) for EN 16931 e-invoicing (XRechnung 3.0, Factur-X / ZUGFeRD PDF/A-3b, Peppol BIS 3.0), PDF-vs-XML IBAN-fraud auditing, DATEV EXTF (`SKR03`/`SKR04`) and French 18-column FEC accounting exports, and ISO 20022 SEPA `pain.001` batch generation and `camt.053` bank reconciliation. Install with `npx skills add francis-lhj1994/eu-einvoice-skill`.
 
 ### Testing
 
