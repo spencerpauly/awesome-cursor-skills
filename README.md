@@ -185,6 +185,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`hyperframes`](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) - Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with `npx skills add heygen-com/hyperframes -a cursor`.
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
+- [`awesome-game-skill`](https://github.com/gdfsdjj145/awesome-game-skill) - 37 open-source game development skills for Cursor, Claude Code, and Codex covering 2D character sprite pipelines (Web & Godot 4), a 60-rule game-feel static repo auditor CLI, CRT shaders, and combat systems, paired with 28 live browser labs on [gameskill.dev](https://gameskill.dev). Install with `npx skills add gdfsdjj145/awesome-game-skill -a cursor`.
 
 ## Plugins
 
