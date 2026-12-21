@@ -122,6 +122,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Security harness that intercepts tool calls in AI coding agents before files change or network is contacted.
 - [`penthera`](https://github.com/danoszz/penthera/tree/main/skills/penthera) - Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only.
 - [review-pro](https://github.com/tufantunc/review-pro) - Tiered code review: triage selects the relevant specialists, they run in parallel, synthesis returns one verdict.
+- [`trustabl-scan`](https://github.com/trustabl/agent-reliability-analyzer/tree/main/skills/trustabl-scan) - Self-audit agent code you just wrote — tool definitions, agent declarations, subagents, skills, MCP registrations and permission settings — for over-broad tool grants, missing guardrails, untyped parameters and absent timeouts, before committing.
 
 ### Dependencies
 
