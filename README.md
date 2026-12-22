@@ -186,6 +186,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
 
+- [`admuse`](https://github.com/Tencent/Admuse) - Tencent's open-source ad-creative skill pack: turn a product photo into a high-performing ad video with your agent. Ships 123 samples distilled from winning ads, 119 personas, 10 skills and 80+ effects; tech report on arXiv (2612.28881). Install with `npx skills add tencent/admuse`; works across Cursor, Claude Code, and Codex.
+
 ## Plugins
 
 Official Cursor marketplace plugins with bundled skills. Install via **Cursor Settings > Plugins**.
