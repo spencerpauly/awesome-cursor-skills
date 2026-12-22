@@ -185,6 +185,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`hyperframes`](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) - Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with `npx skills add heygen-com/hyperframes -a cursor`.
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
+- [`placecall`](https://github.com/voygr-tech/placecall/blob/main/skills/placecall/SKILL.md) - Place real phone calls to US businesses (reservations, appointments, quotes) through IVR menus and holds, and get the outcome and transcript back. Ships as a Cursor plugin with the hosted MCP server.
 
 ## Plugins
 
