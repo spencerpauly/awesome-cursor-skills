@@ -265,6 +265,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [PostHog/context-mill](https://github.com/PostHog/context-mill) - Assemble context for AI agents into Agent Skills-compliant packages.
 - [Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Official skill for drafting, testing, and optimizing custom SKILL.md files.
 - [Skills Config Manager](https://github.com/zhyyhz7785/skills-config-manager) - Local-first library and ledger for Cursor skills and rules; the library is not in effect until you deploy.
+- [A1 Lane Social Publishing Skills](https://github.com/a1lane/a1lane-mcp/tree/main/skills) - Seven installable Agent Skills and Cursor plugin manifest (`.cursor-plugin`) connecting to A1 Lane's hosted MCP server (`https://a1lane.ai/mcp/v1`) for scheduling and post-publish delivery receipts across 12 platforms, plus 6 community connectors ([Cursor guide](https://a1lane.ai/cursor)).
 
 ---
 
