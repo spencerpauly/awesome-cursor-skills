@@ -1,4 +1,5 @@
 # Awesome Cursor Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+- [jarbird-cost-guard](https://github.com/elevenyellow/openrouter-vs-jarbird-live/tree/main/skills/jarbird-cost-guard) - Compare live OpenRouter vs. Jarbird model spreads, top-up fees, context cliffs, prompt-cache break-even, and ZDR routing safety (read-only).
 
 > A curated list of awesome [skills](https://docs.cursor.com/agent/skills) for [Cursor](https://cursor.com), the AI code editor.
 
