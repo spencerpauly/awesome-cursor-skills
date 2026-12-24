@@ -122,6 +122,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Security harness that intercepts tool calls in AI coding agents before files change or network is contacted.
 - [`penthera`](https://github.com/danoszz/penthera/tree/main/skills/penthera) - Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only.
 - [review-pro](https://github.com/tufantunc/review-pro) - Tiered code review: triage selects the relevant specialists, they run in parallel, synthesis returns one verdict.
+- [`pdf-redaction-audit`](https://github.com/Sophon-LLC/sophon-mcp/tree/main/skills/pdf-redaction-audit) - Offline, zero-upload PDF redaction and metadata leak audit skill backed by MIT `sophon-pdf-audit` CLI (OASIS SARIF 2.1.0) and read-only MCP server (`audit_pdf_bytes_locally`) to catch fake black-box overlays, residual DocInfo/XMP metadata, and incremental `%%EOF` saves before committing or RAG ingestion.
 
 ### Dependencies
 
