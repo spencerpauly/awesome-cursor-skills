@@ -169,6 +169,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
 - [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+- [`verify-citations`](https://github.com/lewis-hue/the-eye-citation-mcp/tree/main/skills/verify-citations) - Verify academic DOIs, flag retracted papers, audit BibTeX/LaTeX/Markdown citations for author and year drift, and format APA 7th, IEEE, and BibTeX references via Crossref and OpenAlex.
 
 ### Utilities
 
