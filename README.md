@@ -169,6 +169,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
 - [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+- [`xoenglish`](https://github.com/xoenglish/xoenglish-mcp/tree/main/skills/xoenglish) - Check natural English register and phrasal idioms across 4.84M timestamped sentences from TV, film, public talks, and classic books when drafting docs or UI copy.
 
 ### Utilities
 
