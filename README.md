@@ -187,6 +187,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
 - [`free-llm-apis`](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) - Select an LLM provider with a permanent free tier for text inference and configure the API key.
+- [`wikivectors`](https://github.com/wikivectors/skills/tree/main/skills/wikivectors) - Search current English Wikipedia (updated within the hour) for cited paragraphs, short grounded answers, full pages, infobox facts, tables, and page changes with CC BY-SA 4.0 revision permalinks (1,000 free calls/month, no credit card). Install: `npx skills add wikivectors/skills -a cursor`.
 
 ## Plugins
 
