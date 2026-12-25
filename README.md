@@ -243,6 +243,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) - The most comprehensive collection of `.cursorrules` files, categorized by framework and language.
 - [sanjeed5/awesome-cursor-rules-mdc](https://github.com/sanjeed5/awesome-cursor-rules-mdc) - Curated `.mdc` format rules with a generator tool.
 - [tugkanboz/awesome-cursorrules](https://github.com/tugkanboz/awesome-cursorrules) - Showcases modern Cursor Rules system with MDC format.
+- [Vektor Agent Kits](https://github.com/rodrix91/rodrix-agent-kits) - Free, MIT-licensed bilingual (English/Spanish) Cursor rules in `.mdc` format for Next.js + Supabase, Python and Godot 4, plus CLAUDE.md and AGENTS.md templates.
 
 ### Learning
 
