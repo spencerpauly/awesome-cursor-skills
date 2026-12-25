@@ -59,6 +59,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`agent-kill-switch`](https://github.com/vivekchand/clawmetry/tree/main/skills/agent-kill-switch) - Install ClawMetry to see what the coding agents on the machine are doing and spending, stop one session on request, and hold risky tool calls for approval ([website](https://clawmetry.com)).
 - [`posthog-llm-analytics`](https://github.com/PostHog/skills/tree/main/skills/posthog/llm-analytics) - Instrument LLM calls with token usage, latency, cost tracking, and model comparison.
 - [`posthog-migrations`](https://github.com/PostHog/skills/tree/main/skills/posthog/migrations) - Migrate from other analytics providers (Amplitude, Mixpanel, GA) to PostHog.
+- [`gsc-pap`](https://github.com/aliarifsoydas/gsc-pap-claude-plugin/tree/master/skills) - Six SEO skills on your own Google Search Console, GA4 and Bing data (weekly report, quick wins, traffic drops, indexing, AI search visibility, organic conversions) through the free, read-only GSC PAP MCP server. Ships as a Cursor plugin.
 
 ### Error Tracking & Monitoring
 
