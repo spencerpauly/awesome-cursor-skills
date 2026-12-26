@@ -187,6 +187,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
 - [`free-llm-apis`](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) - Select an LLM provider with a permanent free tier for text inference and configure the API key.
+- [`shaouai-multi-protocol-api-kit`](https://github.com/simonsxxs/shaouai-multi-protocol-api-kit) - Configure and verify multi-protocol AI gateways across Cursor (`/v1/chat/completions`), Claude Code (`/v1/messages`), Codex CLI (`/v1/responses`), and async image/video/audio APIs with live catalog discovery and a zero-dependency Python & Node.js CLI (`aiapio-kit`). Install with `npx skills add simonsxxs/shaouai-multi-protocol-api-kit -a cursor`.
 
 ## Plugins
 
