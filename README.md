@@ -187,8 +187,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
 - [`free-llm-apis`](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) - Select an LLM provider with a permanent free tier for text inference and configure the
-- 
-key - [`neulume-ocr-skills`](https://github.com/neulume/neulume-ocr-mcp/tree/main/skills) - 7 Agent Skills (`batch-ocr`, `image-ocr`, `screenshot-to-excel`, `subtitle-extractor`, `url-ocr`, `video-ocr`, `video-text-search`) for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (JSONL/XLSX). Free trial without registration.
+-  API key.
+[`neulume-ocr-skills`](https://github.com/neulume/neulume-ocr-mcp/tree/main/skills) - 7 Agent Skills (`batch-ocr`, `image-ocr`, `screenshot-to-excel`, `subtitle-extractor`, `url-ocr`, `video-ocr`, `video-text-search`) for hardcoded video subtitle extraction (SRT/WebVTT) and batch image/screenshot OCR (JSONL/XLSX). Free trial without registration.
 
 ## Plugins
 
