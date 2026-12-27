@@ -169,6 +169,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
 - [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+- [`hydratrader-x402`](https://github.com/mauinion/hydratrader-x402-mcp) - OCR scanned PDFs, transcribe and diarize audio recordings, and extract schema-verified JSON from documents, paid per call in Base USDC.
 
 ### Utilities
 
