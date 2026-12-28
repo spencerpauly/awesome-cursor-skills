@@ -156,6 +156,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`@hanv89/azure-arch-skill`](https://github.com/hanv89/azure-icons-for-architecture-diagrams) - Draw Microsoft Azure and Microsoft Fabric architecture diagrams in PlantUML with `<img:URL>` references to 840 first-party-MIT icons; per-vendor `INDEX.md` lets the agent grep by name/tag instead of guessing filenames. Install: `npx @hanv89/azure-arch-skill@latest install --agent=cursor` (per-project install into `<cwd>/.cursor/rules/`).
 - [software-product-discovery](https://github.com/zhyyhz7785/software-product-discovery/tree/main/skills/software-product-discovery) - Web-search competitors, score them, and decide what to build before writing implementation code.
 - [`archify`](https://github.com/tt-a1i/archify) - Interactive diagramming skill (Apache-2.0) for Cursor, Claude Code, Codex, and Devin: 10 validated self-contained HTML diagram types, offline Direct Edit, 8 presets (incl. hand-drawn), `.excalidraw`/`.pptx` export, 8-language Code Analysis, and `archify-action` PR drift guard.
+- [Wondel.ai Skills](https://github.com/wondelai/skills) - 67 skills that apply methods from well-known business, design and engineering books to your own product, from product discovery and pricing to interface reviews, refactoring and system design.
 
 ### Documentation
 
@@ -185,7 +186,8 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`hyperframes`](https://github.com/heygen-com/hyperframes/tree/main/skills/hyperframes) - Make, edit and render videos from Cursor: the agent writes the video as HTML, CSS and GSAP animation, and the open-source (Apache 2.0) HyperFrames CLI renders it to MP4. Install with `npx skills add heygen-com/hyperframes -a cursor`.
 - [`firecrawl`](https://github.com/firecrawl/skills) - Search the web, scrape pages to Markdown or JSON, parse PDFs and documents, crawl and map sites, and click or fill forms on dynamic pages through the Firecrawl CLI. Includes skills for adding the Firecrawl API to app code and workflows such as deep research and SEO audits. Install: `npx skills add firecrawl/skills`.
 - [`deja-search`](https://github.com/vshulcz/deja-vu/blob/main/skills/deja-search/SKILL.md) - Search the coding sessions already on your disk — Cursor, Claude Code, Codex and 20 more agents — for the fix, decision or command from an earlier session before re-deriving it; needs the `deja` binary.
-- [`placecall`](https://github.com/voygr-tech/placecall/blob/main/skills/placecall/SKILL.md) - Place real phone calls to US businesses (reservations, appointments, quotes) through IVR menus and holds, and get the outcome and transcript back. Ships as a Cursor plugin with the hosted MCP server.
+- [`free-llm-apis`](https://www.skills.sh/mnfst/awesome-free-llm-apis/free-llm-apis) - Select an LLM provider with a permanent free tier for text inference and configure the API key.
+- [`placecall`](https://github.com/voygr-tech/placecall/blob/main/skills/placecall/SKILL.md) - Place real phone calls to businesses in the US, UK, Canada, Australia and other countries (reservations, appointments, quotes) through phone menus and holds, and get the outcome and transcript back. Ships as a Cursor plugin with the hosted MCP server.
 
 ## Plugins
 
