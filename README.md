@@ -81,6 +81,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`aftertaste`](https://github.com/mcbbugu/aftertaste) - Screenshot a preview URL and score whether the UI still looks like AI slop. Can write a Cursor skill from the fonts and colors it found.
 - [`api-smoke-testing`](resources/api-smoke-testing/SKILL.md) - Discover API routes from the codebase, hit every endpoint, and report which ones return errors.
 - [agent-qa](https://github.com/vostride/agent-qa/tree/main/skills) - Three Cursor-compatible Agent Skills for authoring, running, and triaging natural-language web/mobile tests with persistent execution memory.
+- [`contract-guard`](https://github.com/chaladshop/contract-guard) - Local-first MIT skill, CLI, and 4-tool stdio MCP server that detects weakened tests, deleted assertions, skipped cases, and silent exception handlers in AI-generated git diffs while enforcing `@contract(requires/ensures)` runtime invariants (Python stdlib, zero dependencies).
 
 ### Workflow
 
