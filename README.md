@@ -267,6 +267,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [PostHog/context-mill](https://github.com/PostHog/context-mill) - Assemble context for AI agents into Agent Skills-compliant packages.
 - [Anthropic Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) - Official skill for drafting, testing, and optimizing custom SKILL.md files.
 - [Skills Config Manager](https://github.com/zhyyhz7785/skills-config-manager) - Local-first library and ledger for Cursor skills and rules; the library is not in effect until you deploy.
+- [start-vibing-stacks](https://github.com/0x57-1/start-vibing-stacks) - CLI (`npx start-vibing-stacks`) that detects 8 stacks and generates/syncs `.cursor/{rules,mcp.json,hooks.json}`, `.agents/skills/`, `AGENTS.md`, same-worktree file leases, and `svs-peers` MCP across Cursor, Claude Code, Codex CLI, Kimi, and Grok.
 
 ---
 
