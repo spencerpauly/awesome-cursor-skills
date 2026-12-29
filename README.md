@@ -122,6 +122,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [HOL Guard](https://github.com/hashgraph-online/hol-guard) - Security harness that intercepts tool calls in AI coding agents before files change or network is contacted.
 - [`penthera`](https://github.com/danoszz/penthera/tree/main/skills/penthera) - Security scanner for web apps covering TLS, headers, auth hardening, secret scanning, IDOR/OAuth, and injection probes, with OWASP-mapped findings and SARIF output. Runs as a Cursor skill or CLI for authorized testing only.
 - [review-pro](https://github.com/tufantunc/review-pro) - Tiered code review: triage selects the relevant specialists, they run in parallel, synthesis returns one verdict.
+- [`jev-perspective-video-safety-gate-mcp`](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) - Drop-in MCP safety & toxicity gate replacing Google Perspective API (sunsetting Dec 31, 2026) with Cursor zero-key MCP config, 3-second zero-dependency Python 3 smoke CLI ([v1.0.0](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp/releases/tag/v1.0.0)), and [Glama v1.0.0](https://glama.ai/mcp/servers/@ldc861117/jev-perspective-video-safety-gate-mcp) / [n8n #26394](https://n8n.io/workflows/26394) compliance ecosystem.
 
 ### Dependencies
 
