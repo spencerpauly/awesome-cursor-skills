@@ -259,6 +259,7 @@ Cursor Rules (`.cursorrules` / `.cursor/rules/`) are complementary to skills —
 - [CursorDirectory](https://cursor.directory/) - Community directory for Cursor rules and configurations.
 - [awesome-agentic-ai](https://github.com/adriannoes/awesome-agentic-ai) - Learning hub of Cursor, Claude Code, and Codex skills, prompts, notebooks, and papers.
 - [Awesome Web Scraping Skills](https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills) - Curated list of Agent Skills for web scraping, crawling and browser automation.
+- [Agent-Skills.md](https://agent-skills.md/) - Free, searchable directory of 70,000+ Agent Skills indexed from public GitHub repositories, with the full SKILL.md and the install command on each page.
 
 ### Tools
 
