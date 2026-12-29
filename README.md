@@ -235,6 +235,7 @@ Official Cursor marketplace plugins with bundled skills. Install via **Cursor Se
 - [ClickHouse Loom](https://cursor.com/marketplace/clickhouse-loom) - (`loom`, `loom-code` + 2 more) Shared memory linked to code, a code index and document search from a self-hosted server via MCP.
 
 ## Cursor Resources
+- [milearc-flight-miles](https://github.com/victorjones2027/flight-miles-geodesic/tree/main/skills/milearc-flight-miles) - Zero-key WGS-84 Vincenty flight distance, aircraft range, and EU261/UK261 distance tier skill via REST API, MCP, JS, and Go.
 
 ### Cursor Rules
 
