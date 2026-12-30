@@ -169,6 +169,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`ste-lite`](https://github.com/dtnghla/ste-lite) - Apply ASD-STE100 Simplified Technical English to agent replies, with examples and a checker script.
 
 - [`humanpen-skill`](https://github.com/humanpen/humanpen-skill) - Agent skill for document translation, citation conversion, condensation, and rewriting through the credit-based HumanPen API.
+- [`agentpulse-office`](https://github.com/lang-d/agentpulse-office-mcp) - Export Markdown/LaTeX, tables, slides, OpenAPI specs, SQL/Prisma schemas, and TypeScript/Zod types to native offline .docx, .xlsx, and .pptx files via zero-dependency MCP tools.
 
 ### Utilities
 
