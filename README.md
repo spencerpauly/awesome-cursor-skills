@@ -91,7 +91,6 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`systematic-debugging`](resources/systematic-debugging/SKILL.md) - Structured debugging methodology — reproduce, isolate, hypothesize, and verify using git bisect, binary search, and logging.
 - [`chatcrystal`](https://github.com/ZengLiangYi/ChatCrystal/tree/main/skills) - Local-first memory recall and writeback skills for AI coding sessions via ChatCrystal Core and MCP.
 - [`paleo`](https://github.com/mocasus/paleo) - A collection of 6 token-saving skills for AI coding agents (compress output, trim context, budget caps, merge chatter, summarize tool output, compact JSON) — benchmarked median 53.8% fewer output tokens, zero quality loss. Installs in Cursor via `npx skills add mocasus/paleo` (also Claude Code, Codex, Gemini CLI, OpenCode, Qwen).
-- [chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm) - Runs parallel coding-agent swarms, untrusted code execution, 3-way workspace merges, and sub-millisecond Wasm isolates on bare-metal Linux 6.12 KVM microVMs via hosted MCP (`https://chronovm.com/mcp`) or Python/TypeScript SDKs.
 
 ### Infrastructure & DevOps
 
@@ -105,6 +104,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`cohesivity`](https://github.com/cohesivity-org/cohesivity-plugin/tree/main/skills/cohesivity) - cohesivity.ai offers free agent native backend services. Anonymous account (no-signup) to get started through MCP or API. Hosting, postgres, email, storage, containers, LLMs, voice and third-party APIs. Includes free tiers and 5 USD/mo in AI and Search credits. Top-ups through x402.
 
 - [Shipvela Publish](https://github.com/stefanautomateed/shipvela-codex/tree/main/plugins/shipvela/skills/publish) - Publish static websites through an OAuth MCP connection with owner review of staged files, then inspect deployment status and logs; requires a Shipvela account (Hobby: 3 projects and 20 publishes/month).
+- [chronovm-swarm](https://github.com/apenugon/chronovm/tree/main/skills/chronovm-swarm) - Runs parallel coding-agent swarms, untrusted code execution, 3-way workspace merges, and sub-millisecond Wasm isolates on bare-metal Linux 6.12 KVM microVMs via hosted MCP (`https://chronovm.com/mcp`) or Python/TypeScript SDKs.
 
 ### Code Quality & Security
 
