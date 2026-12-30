@@ -70,6 +70,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [`adding-stripe`](resources/adding-stripe/SKILL.md) - Integrate Stripe checkout, subscriptions, webhooks, and customer portal.
 - [`authsome`](https://github.com/agentrhq/authsome) - Local credential broker for AI agents. Log in once via OAuth2 or API key, encrypted vault stores credentials, local proxy injects them at request time so Cursor's agent never sees raw secrets. 45 providers bundled including GitHub, Google, OpenAI, Linear, Slack, Notion, Resend, Stripe.
 - [`eu-einvoicing-en16931-compliance`](https://github.com/usernamap/eu-b2b-compliance-mcp/tree/main/skills/eu-einvoicing-en16931-compliance) - Validate, parse, generate, and convert EU/FR 2026 EN 16931 e-invoices (Factur-X PDF/A-3, Peppol UBL, XRechnung 3.0), run live INSEE/VIES/OpenPeppol audits, and generate/parse ISO 20022 SEPA pain.001, pain.008 & camt.053/054 XML via Remote MCP.
+- [`chargebackdesk`](https://github.com/dheerajitbhu/chargebackdesk-plugin) - Three Agent Skills (`check-disputes`, `gather-dispute-evidence`, `respond-to-dispute`) and a remote Streamable HTTP MCP connector (`https://app.thechargebackdesk.com/mcp`) for Stripe chargebacks and disputes: inspect disputes, gather evidence from your own records, and review responses before sending on [thechargebackdesk.com](https://thechargebackdesk.com/assistants/mcp).
 
 ### Testing
 
