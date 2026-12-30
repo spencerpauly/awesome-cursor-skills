@@ -157,6 +157,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 - [software-product-discovery](https://github.com/zhyyhz7785/software-product-discovery/tree/main/skills/software-product-discovery) - Web-search competitors, score them, and decide what to build before writing implementation code.
 - [`archify`](https://github.com/tt-a1i/archify) - Interactive diagramming skill (Apache-2.0) for Cursor, Claude Code, Codex, and Devin: 10 validated self-contained HTML diagram types, offline Direct Edit, 8 presets (incl. hand-drawn), `.excalidraw`/`.pptx` export, 8-language Code Analysis, and `archify-action` PR drift guard.
 - [Wondel.ai Skills](https://github.com/wondelai/skills) - 67 skills that apply methods from well-known business, design and engineering books to your own product, from product discovery and pricing to interface reviews, refactoring and system design.
+- [blackice-skills](https://github.com/MoonlightClarity/blackice-skills) - 156 portable reasoning, verification, root-cause debugging, research, and first-principles (`fp-*`) Agent Skills exported from [BLACKICE](https://github.com/MoonlightClarity/BLACKICE) (`v3.0.28`, Apache-2.0) with full version provenance.
 
 ### Documentation
 
