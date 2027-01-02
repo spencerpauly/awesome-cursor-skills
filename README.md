@@ -85,6 +85,7 @@ Skills that harness Cursor's unique agent capabilities — things only an AI ins
 ### Workflow
 
 - [`babysitting-pr`](resources/babysitting-pr/SKILL.md) - Monitor an open PR for CI failures, review comments, and merge conflicts — then fix them automatically to keep the PR merge-ready.
+- [Artificial Persona Local](https://github.com/Artificial-Persona/artificial-persona-local) - Open-source (MIT) local-first MCP server for sharing isolated `AGENTS.md`, `SKILL.md` skills, files, and private notes across Cursor, Claude Code, VS Code, and Codex.
 - [`creating-pr`](resources/creating-pr/SKILL.md) - Create clean, review-ready pull requests with conventional titles, structured descriptions, and linked issues.
 - [`writing-commit-messages`](resources/writing-commit-messages/SKILL.md) - Write conventional commit messages with type prefixes, scopes, and meaningful descriptions.
 - [`incident-response`](resources/incident-response/SKILL.md) - Handle production incidents — triage severity, mitigate, communicate status, and write blameless postmortems.
